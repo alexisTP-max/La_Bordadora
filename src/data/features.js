@@ -8,13 +8,13 @@ const features = [
           description: "Amplia gama de colores firmes, lisos y matizados fabricados en algodón 100 % mercerizado de 6 hebras.", // Descripción de la sección
           items: [
               // Lista de productos individuales con sus detalles
-              { name: "Almohadones", price: "$0", imageUrl: "/src/img/costura1.jpg" }, // Usando la imagen de hilo
-              { name: "Servilletas", price: "$0", imageUrl: "/src/img/costura2.jpg" },
-              { name: "Manteles", price: "$0", imageUrl: "/src/img/costura3.jpg" },
-              { name: "Sublimada", price: "$0", imageUrl: "/src/img/costura4.jpg" },
-              { name: "Manta Cruda", price: "$0", imageUrl: "/src/img/costura5.jpg" },
-              { name: "Diamante", price: "$0", imageUrl: "/src/img/costura6.jpg" },
-              { name: "Alemanisco", price: "$0", imageUrl: "/src/img/costura7.jpg" },
+              { name: "Almohadones", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/almohadon.jpg" }, // Usando la imagen de hilo
+              { name: "Servilletas", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/servilletas.jpg" },
+              { name: "Manteles", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/manteles.jpg" },
+              { name: "Sublimada", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/sublimada.jpg" },
+              { name: "Manta Cruda", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/manta.jpg" },
+              { name: "Diamante", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/diamante.jpg" },
+              { name: "Alemanisco", price: "$0", imageUrl: "https://labordadora.com/_gal-costura/img/alemanisco.jpg" },
           ],
       },
   },
